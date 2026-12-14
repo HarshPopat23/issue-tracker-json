@@ -1,0 +1,238 @@
+{
+  "organization": "json-schema-org",
+  "default_repository": "json-schema-org/website",
+  "generated_at": "2026-12-14T12:54:50.211Z",
+  "count": 23,
+  "repositories": [
+    {
+      "full_name": "json-schema-org/website",
+      "name": "website",
+      "description": "JSON Schema website",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 480,
+      "stargazers_count": 185,
+      "pushed_at": "2026-12-13T12:42:17Z"
+    },
+    {
+      "full_name": "json-schema-org/json-schema-spec",
+      "name": "json-schema-spec",
+      "description": "The JSON Schema specification",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 79,
+      "stargazers_count": 5253,
+      "pushed_at": "2026-12-10T06:06:23Z"
+    },
+    {
+      "full_name": "json-schema-org/JSON-Schema-Test-Suite",
+      "name": "JSON-Schema-Test-Suite",
+      "description": "A language agnostic test suite for the JSON Schema specifications",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 85,
+      "stargazers_count": 761,
+      "pushed_at": "2026-12-10T07:13:52Z"
+    },
+    {
+      "full_name": "json-schema-org/community",
+      "name": "community",
+      "description": "A space to discuss community and organisational related things",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 42,
+      "stargazers_count": 138,
+      "pushed_at": "2026-09-09T13:57:36Z"
+    },
+    {
+      "full_name": "json-schema-org/json-schema-vocabularies",
+      "name": "json-schema-vocabularies",
+      "description": "Experimental vocabularies under consideration for standardization",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 45,
+      "stargazers_count": 65,
+      "pushed_at": "2026-11-28T06:35:03Z"
+    },
+    {
+      "full_name": "json-schema-org/tour",
+      "name": "tour",
+      "description": "A tour of JSON Schema",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 52,
+      "stargazers_count": 48,
+      "pushed_at": "2025-11-03T17:25:01Z"
+    },
+    {
+      "full_name": "json-schema-org/landscape",
+      "name": "landscape",
+      "description": "The JSON Schema Landscape",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 13,
+      "stargazers_count": 25,
+      "pushed_at": "2026-11-20T12:55:53Z"
+    },
+    {
+      "full_name": "json-schema-org/vocab-idl",
+      "name": "vocab-idl",
+      "description": "Help and clarify how JSON Schema can be interpreted from validation rules to data definition. This extends to how those data definitions can be represented in any programming language",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 23,
+      "stargazers_count": 20,
+      "pushed_at": "2024-05-02T22:41:31Z"
+    },
+    {
+      "full_name": "json-schema-org/json-hyperschema-spec",
+      "name": "json-hyperschema-spec",
+      "description": "A *future* location for the JSON Hyper-Schema I-D sources.",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 14,
+      "stargazers_count": 16,
+      "pushed_at": "2024-05-02T22:43:46Z"
+    },
+    {
+      "full_name": "json-schema-org/.github",
+      "name": ".github",
+      "description": "Our organization-wide Code of Conduct. Also see the community repository.",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 9,
+      "stargazers_count": 12,
+      "pushed_at": "2025-12-27T15:04:22Z"
+    },
+    {
+      "full_name": "json-schema-org/vocab-database",
+      "name": "vocab-database",
+      "description": "A proposed JSON Schema vocabulary for common database use cases",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 3,
+      "stargazers_count": 10,
+      "pushed_at": "2024-05-02T22:31:43Z"
+    },
+    {
+      "full_name": "json-schema-org/json-schema-linting",
+      "name": "json-schema-linting",
+      "description": "Linting tools to help build better JSON Schemas",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 19,
+      "stargazers_count": 9,
+      "pushed_at": "2024-05-02T22:38:11Z"
+    },
+    {
+      "full_name": "json-schema-org/referencing",
+      "name": "referencing",
+      "description": "Proposals for a possible specification encompassing the varying uses of \"$ref\"",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 12,
+      "stargazers_count": 9,
+      "pushed_at": "2024-05-02T22:44:41Z"
+    },
+    {
+      "full_name": "json-schema-org/conference",
+      "name": "conference",
+      "description": "The JSON Schema conference website",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 20,
+      "stargazers_count": 8,
+      "pushed_at": "2026-11-20T12:23:06Z"
+    },
+    {
+      "full_name": "json-schema-org/ecosystem",
+      "name": "ecosystem",
+      "description": "Showcasing and documenting the JSON Schema Ecosystem",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 22,
+      "stargazers_count": 7,
+      "pushed_at": "2024-06-25T08:55:08Z"
+    },
+    {
+      "full_name": "json-schema-org/upgrade-downgrade-rules",
+      "name": "upgrade-downgrade-rules",
+      "description": "A set of transformation rules to convert between JSON Schema specification versions",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 3,
+      "stargazers_count": 4,
+      "pushed_at": "2024-09-06T09:56:16Z"
+    },
+    {
+      "full_name": "json-schema-org/repo-template",
+      "name": "repo-template",
+      "description": "A template repo that's pre-initialized with a license, CoC, etc.",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 3,
+      "pushed_at": "2024-05-02T22:29:54Z"
+    },
+    {
+      "full_name": "json-schema-org/TSC",
+      "name": "TSC",
+      "description": "The repository where the JSON Schema TSC discuss and decide things",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 8,
+      "stargazers_count": 2,
+      "pushed_at": "2024-07-16T13:52:39Z"
+    },
+    {
+      "full_name": "json-schema-org/brand",
+      "name": "brand",
+      "description": "JSON Schema branding guidelines",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 1,
+      "pushed_at": "2024-05-02T22:45:43Z"
+    },
+    {
+      "full_name": "json-schema-org/understanding-json-schema",
+      "name": "understanding-json-schema",
+      "description": "A website aiming to provide more accessible documentation for JSON schema.",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 1503,
+      "pushed_at": "2023-11-03T10:31:03Z"
+    },
+    {
+      "full_name": "json-schema-org/json-schema-org.github.io",
+      "name": "json-schema-org.github.io",
+      "description": "JSON Schema website",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 294,
+      "pushed_at": "2023-10-24T14:52:54Z"
+    },
+    {
+      "full_name": "json-schema-org/json-schema-test-suite-npm",
+      "name": "json-schema-test-suite-npm",
+      "description": "NPM / node.js-specific support for json-schema-org/JSON-Schema-Test-Suite",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 1,
+      "stargazers_count": 6,
+      "pushed_at": "2022-07-21T12:17:02Z"
+    },
+    {
+      "full_name": "json-schema-org/blog",
+      "name": "blog",
+      "description": "The JSON Schema blog",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 5,
+      "pushed_at": "2023-10-23T13:41:27Z"
+    }
+  ]
+}
